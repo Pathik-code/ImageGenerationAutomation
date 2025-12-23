@@ -1,0 +1,12 @@
+/* Main App Styling */
+.stApp {
+    background: linear-gradient(135deg, #1e1e2e 0%, #16213e 100%);
+    color: #e0e0e0;
+}
+
+
+
+/* Custom fonts generally need to be imported or system fonts */
+body {
+    font-family: 'Inter', sans-serif;
+}
